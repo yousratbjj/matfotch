@@ -21,17 +21,27 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent
 OUT = BASE / "concours.json"
 LIST_URL = "https://www.emploi-public.ma/fr/concours-liste"
-UA = {"User-Agent": "MatfotchCollector/1.0 (+https://www.emploi-public.ma reader; daily, low volume)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml", "Accept-Language": "fr-FR,fr;q=0.9"}
 
 MONTHS = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai": 5,
           "juin": 6, "juillet": 7, "août": 8, "aout": 8, "septembre": 9,
           "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12}
 
 
-def fetch(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return r.read().decode("utf-8", "replace")
+def fetch(url, tries=4):
+    import time
+    last = None
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as e:
+            last = e
+            print(f"fetch attempt {attempt + 1} failed: {e}")
+            time.sleep(10 * (attempt + 1))
+    raise last
 
 
 def text_lines(html_doc):
