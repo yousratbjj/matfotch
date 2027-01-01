@@ -49,7 +49,7 @@ a.go:hover{background:var(--terra)}
 .notice{display:none;background:#274a3c;border:1px solid #3f6d59;color:#ffe1a8;border-radius:10px;padding:12px 14px;font-size:14px}
 footer{max-width:1060px;margin:0 auto;padding:6px 22px 46px;color:var(--muted);font-size:13px}
 footer a{color:var(--green)}
-@media(max-width:640px){.ticket{grid-template-columns:74px 1fr}.ticket a.go{grid-column:1/-1;text-align:center}.when b{font-size:30px}}
+@media(max-width:640px){header{flex-direction:column;align-items:flex-start}nav{display:flex;overflow-x:auto;max-width:100%;padding-bottom:4px}nav a{margin:0 14px 0 0;white-space:nowrap;font-size:13px}.ticket{grid-template-columns:74px 1fr}.ticket a.go{grid-column:1/-1;text-align:center}.when b{font-size:30px}}
 </style></head><body>
 <header><div class="logo">Matfotch<span>.</span><small>Concours Maroc · délais en direct</small></div>
 <nav class="sans"><a href="index.html#delais">Délais</a><a href="about.html">À propos</a><a href="anti-spam.html">Anti-spam</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions</a><a href="unsubscribe.html">Désinscription</a><a href="contact.html">Contact</a></nav></header>
@@ -65,6 +65,7 @@ footer a{color:var(--green)}
 <div class="tick"><b id="stat-week">…</b><span>ferment sous 7 jours</span></div>
 </div></section>
 
+<p class="sans" id="freshness" style="text-align:center;color:var(--muted);font-size:13px;margin:14px 0 0"></p>
 <div class="controls sans">
 <input id="q" type="search" placeholder="Chercher : santé, technicien, intérieur, finances…">
 <div class="chips" id="chips">
@@ -75,7 +76,8 @@ footer a{color:var(--green)}
 <button class="chip" data-dip="master">Master</button>
 <button class="chip" data-dip="ingenieur">Ingénieur</button>
 <button class="chip" data-dip="doctorat">Doctorat</button>
-</div></div>
+</div>
+<p class="sans" id="filter-note" style="color:var(--muted);font-size:13px;margin:10px 2px 0">Filtre par diplôme : affiche les concours accessibles avec ce diplôme ou un diplôme inférieur.</p></div>
 
 <div class="wrap" id="delais">
 <h2 class="sec sans">Délais en cours — du plus urgent au plus lointain</h2>
@@ -84,7 +86,7 @@ footer a{color:var(--green)}
 
 <section class="alert" id="alertes"><div class="box">
 <div><h2>Les alertes arrivent bientôt.</h2>
-<p>Prochaine étape : un email quand un concours correspond à ton diplôme, et des rappels <b>7, 3 et 1 jour</b> avant la fermeture. Ce n'est pas encore actif — laisse ton profil, tu seras prévenu à l'ouverture.</p></div>
+<p>Prochaine étape : un email quand un concours correspond à ton diplôme, et des rappels <b>7, 3 et 1 jour</b> avant la fermeture. Ce n'est pas encore actif : ce formulaire n'envoie rien et ne crée aucune inscription. Il garde juste ton profil dans ce navigateur pour te rappeler de revenir t'inscrire à l'ouverture.</p></div>
 <form id="signup" class="sans">
 <input type="email" id="email" required placeholder="Ton email">
 <select id="diploma">
@@ -124,20 +126,32 @@ function render(){
   document.getElementById('stat-next').textContent=open.length?fmtDate(open[0].deadline).replace(/ \d{4}$/,''):'—';
   document.getElementById('stat-week').textContent=open.filter(c=>days(c)<=7).length;
   const shown=open.filter(c=>(dip==='all'||RANK[dip]>=RANK[c.diploma_level])
-    &&(!q||(c.title+' '+c.administration).toLowerCase().includes(q)));
-  document.getElementById('list').innerHTML=shown.map(c=>{
+    &&(!q||(c.title+' '+c.administration+' '+(c.keywords||[]).join(' ')).toLowerCase().includes(q)));
+  const groups=[['🔴 Ferme cette semaine',shown.filter(c=>days(c)<=7)],
+                ['🟠 Ferme sous 30 jours',shown.filter(c=>days(c)>7&&days(c)<=30)],
+                ['🟢 Plus tard',shown.filter(c=>days(c)>30)]];
+  document.getElementById('filter-note').textContent=
+    shown.length+' concours affichés sur '+open.length+'. Filtre par diplôme : concours accessibles avec ce diplôme ou un diplôme inférieur.';
+  const ticket=c=>{
     const d=days(c);
     return `<article class="ticket ${d<=7?'hot':''}">
       <div class="when"><b>${d}</b><span>${d<=1?'jour restant':'jours restants'}</span></div>
       <div><h3>${esc(c.title)}</h3>
       <div class="meta sans">Dernier délai : <b>${fmtDate(c.deadline)} à ${esc(c.deadline.slice(11,16))}</b>
-      ${c.exam_date?'· Épreuve : '+fmtDate(c.exam_date):''}<br>Profil : ${esc(c.diploma_label)}</div>
+      · Épreuve : ${c.exam_date?fmtDate(c.exam_date):'voir avis officiel'}<br>Profil : ${esc(c.diploma_label)}</div>
       <span class="tag sans">${(c.posts||0).toLocaleString('fr-FR')} postes</span>
       ${d<=7?'<span class="tag sans" style="background:#f6ddd2;color:#8a3418">Ferme bientôt</span>':''}</div>
       <a class="go sans" href="${esc(c.official_url)}" target="_blank" rel="noopener">Avis officiel →</a>
     </article>`;
-  }).join('')||'<p>Aucun concours ne correspond à ce filtre pour le moment.</p>';
+  };
+  document.getElementById('list').innerHTML=groups.filter(g=>g[1].length)
+    .map(g=>'<h3 class="sans" style="margin:26px 0 4px;font-size:15px">'+g[0]+' ('+g[1].length+')</h3>'+g[1].map(ticket).join('')).join('')
+    ||'<p>Aucun concours ne correspond à ce filtre pour le moment.</p>';
 }
+fetch('meta.json?v='+Date.now()).then(r=>r.json()).then(m=>{
+  document.getElementById('freshness').textContent=
+   'Dernière collecte : '+m.collected_at+' · Source : emploi-public.ma · '+m.offers+' concours, '+Number(m.postes).toLocaleString('fr-FR')+' postes';
+}).catch(()=>{});
 fetch('concours.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();})
   .catch(()=>{document.getElementById('list').textContent='Données momentanément indisponibles.';});
 document.getElementById('q').addEventListener('input',render);
@@ -149,7 +163,7 @@ document.getElementById('chips').addEventListener('click',e=>{
 document.getElementById('signup').addEventListener('submit',e=>{
   e.preventDefault();
   const n=document.getElementById('notice');n.style.display='block';
-  n.textContent="Noté sur cet appareil. Les alertes email ouvrent très bientôt — reviens confirmer ton inscription à l'ouverture.";
+  n.textContent="Profil gardé dans ce navigateur uniquement — tu n'es pas encore inscrit. À l'ouverture des alertes, reviens confirmer ton email avant tout envoi.";
   try{localStorage.setItem('matfotch-profile',JSON.stringify({
     email:document.getElementById('email').value,
     diploma:document.getElementById('diploma').value}));}catch(_){}
