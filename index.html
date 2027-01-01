@@ -7,10 +7,10 @@
 :root{--paper:#faf6ee;--ink:#17352b;--green:#0e6b4f;--terra:#c8502e;--sand:#efe6d4;--line:#ddd2ba;--muted:#6d7a6e}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
 .sans{font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif}
-header{max-width:1060px;margin:0 auto;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink)}
+header{max-width:1060px;margin:0 auto;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:3px double var(--ink)}
 .logo{font-size:28px;font-weight:900;letter-spacing:-.5px}.logo span{color:var(--terra)}
 .logo small{display:block;font-size:12px;font-weight:400;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
-nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-weight:700;font-size:14px}
+nav a{color:var(--ink);text-decoration:none;margin-left:16px;font-weight:700;font-size:14px}
 .hero{max-width:1060px;margin:0 auto;padding:44px 22px 8px;text-align:center}
 .hero .ar{font-size:22px;color:var(--terra);font-weight:700}
 .hero h1{font-size:clamp(38px,7vw,68px);line-height:1.02;margin:12px 0;font-weight:900}
@@ -52,7 +52,7 @@ footer a{color:var(--green)}
 @media(max-width:640px){.ticket{grid-template-columns:74px 1fr}.ticket a.go{grid-column:1/-1;text-align:center}.when b{font-size:30px}}
 </style></head><body>
 <header><div class="logo">Matfotch<span>.</span><small>Concours Maroc · délais en direct</small></div>
-<nav class="sans"><a href="#delais">Délais</a><a href="#alertes">Alertes</a></nav></header>
+<nav class="sans"><a href="index.html#delais">Délais</a><a href="about.html">À propos</a><a href="anti-spam.html">Anti-spam</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions</a><a href="unsubscribe.html">Désinscription</a><a href="contact.html">Contact</a></nav></header>
 
 <section class="hero">
 <div class="ar">ما تفوت حتى مباراة</div>
