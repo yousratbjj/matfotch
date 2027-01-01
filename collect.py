@@ -29,18 +29,18 @@ MONTHS = {"janvier": 1, "février": 2, "fevrier": 2, "mars": 3, "avril": 4, "mai
           "octobre": 10, "novembre": 11, "décembre": 12, "decembre": 12}
 
 
-def fetch(url, tries=4):
+def fetch(url, tries=2):
     import time
     last = None
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=25) as r:
                 return r.read().decode("utf-8", "replace")
         except Exception as e:
             last = e
             print(f"fetch attempt {attempt + 1} failed: {e}")
-            time.sleep(10 * (attempt + 1))
+            time.sleep(5)
     raise last
 
 
