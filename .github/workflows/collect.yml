@@ -1,7 +1,5 @@
-name: Collect concours (daily)
+name: Collect concours (manual)
 on:
-  schedule:
-    - cron: "15 7 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
