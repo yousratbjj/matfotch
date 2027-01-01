@@ -1,117 +1,152 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Matfotch — ما تفوت حتى مباراة | Radar des concours Maroc</title>
-<meta name="description" content="Matfotch surveille les concours de la fonction publique marocaine et te prévient avant le dernier délai.">
+<title>Matfotch — ما تفوت حتى مباراة | Concours Maroc, délais en direct</title>
+<meta name="description" content="Tous les concours de la fonction publique marocaine ouverts, triés par dernier délai. Collectés chaque matin depuis emploi-public.ma.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;color:#e8ecf4;background:#0d1220;line-height:1.55}
-header{padding:16px 22px;display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto}
-.logo{font-weight:900;font-size:24px}.logo span{color:#ffb02e}
-nav a{color:#9fb0cc;text-decoration:none;margin-left:18px;font-size:14px;font-weight:600}
-.hero{max-width:1080px;margin:0 auto;padding:34px 22px 6px}
-.kicker{color:#ffb02e;font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
-.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:10px 0;color:#fff}.hero h1 em{color:#ffb02e;font-style:normal}
-.hero p{font-size:17px;color:#b9c4da;max-width:620px}
-.stats{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
-.stat{background:#151d33;border:1px solid #24304f;border-radius:14px;padding:14px 18px;min-width:140px}
-.stat b{display:block;font-size:26px;color:#fff}.stat span{color:#8fa1c0;font-size:13px}
-.wrap{max-width:1080px;margin:0 auto;padding:10px 22px 30px;display:grid;grid-template-columns:1fr;gap:18px}
-@media(min-width:900px){.wrap{grid-template-columns:380px 1fr;align-items:start}}
-.panel{background:#151d33;border:1px solid #24304f;border-radius:18px;padding:22px}
-.panel h2{margin:0 0 4px;color:#fff;font-size:20px}.sub{color:#8fa1c0;font-size:14px;margin:0 0 8px}
-label{display:block;font-weight:700;margin:16px 0 6px;font-size:13px;color:#c7d2e8;text-transform:uppercase;letter-spacing:.6px}
-input,select{width:100%;padding:12px;border:1px solid #2c3a5e;border-radius:11px;font-size:16px;background:#0d1220;color:#fff}
-button{margin-top:20px;width:100%;padding:15px;border:0;border-radius:11px;background:#ffb02e;color:#1a1206;font-size:17px;font-weight:900;cursor:pointer}
-.item{display:grid;grid-template-columns:74px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #24304f}
-.days{text-align:center;background:#0d1220;border:1px solid #2c3a5e;border-radius:14px;padding:10px 4px;height:fit-content}
-.days.match{border-color:#ffb02e}.days b{display:block;font-size:30px;color:#ffb02e;line-height:1}
-.days.hot b{color:#ff5d5d}.days span{font-size:11px;color:#8fa1c0;text-transform:uppercase;letter-spacing:1px}
-.item h3{margin:0 0 5px;font-size:17px;color:#fff}.meta{color:#9fb0cc;font-size:14px}.meta b{color:#e8ecf4}
-.tag{display:inline-block;background:#1d2a47;color:#c7d2e8;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;margin:6px 6px 0 0}
-.tag.you{background:#ffb02e;color:#1a1206}
-a.btn{display:inline-block;margin-top:10px;background:#ffb02e;color:#1a1206;padding:9px 16px;border-radius:9px;text-decoration:none;font-weight:800}
-.notice{display:none;background:#2a2110;border:1px solid #6b5316;color:#ffd98a;border-radius:12px;padding:14px 16px;margin-top:16px}
-footer{max-width:1080px;margin:0 auto;padding:10px 22px 44px;color:#71829f;font-size:13px}footer a{color:#ffb02e}
+:root{--paper:#faf6ee;--ink:#17352b;--green:#0e6b4f;--terra:#c8502e;--sand:#efe6d4;--line:#ddd2ba;--muted:#6d7a6e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+.sans{font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif}
+header{max-width:1060px;margin:0 auto;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:3px double var(--ink)}
+.logo{font-size:28px;font-weight:900;letter-spacing:-.5px}.logo span{color:var(--terra)}
+.logo small{display:block;font-size:12px;font-weight:400;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-weight:700;font-size:14px}
+.hero{max-width:1060px;margin:0 auto;padding:44px 22px 8px;text-align:center}
+.hero .ar{font-size:22px;color:var(--terra);font-weight:700}
+.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.02;margin:12px 0;font-weight:900}
+.hero h1 em{color:var(--green);font-style:italic}
+.hero p{max-width:640px;margin:0 auto;color:#43544a;font-size:18px}
+.ticker{max-width:1060px;margin:30px auto 0;padding:0 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border:1px solid var(--line);background:#fff}
+.tick{padding:18px;text-align:center;border-right:1px solid var(--line)}.tick:last-child{border-right:0}
+.tick b{display:block;font-size:34px;line-height:1;color:var(--green)}
+.tick.hot b{color:var(--terra)}
+.tick span{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted)}
+.controls{max-width:1060px;margin:28px auto 0;padding:0 22px}
+.controls input{width:100%;padding:15px 18px;border:2px solid var(--ink);border-radius:40px;font-size:16px;background:#fff;color:var(--ink)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1.5px solid var(--ink);background:transparent;border-radius:30px;padding:7px 16px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--ink);color:var(--paper)}
+.wrap{max-width:1060px;margin:0 auto;padding:26px 22px 10px}
+h2.sec{font-size:15px;text-transform:uppercase;letter-spacing:3px;color:var(--terra);border-bottom:1px solid var(--line);padding-bottom:8px}
+.ticket{display:grid;grid-template-columns:96px 1fr auto;gap:18px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);border-radius:6px;padding:18px;margin:14px 0;align-items:center}
+.ticket.hot{border-left-color:var(--terra)}
+.when{text-align:center;border-right:1px dashed var(--line);padding-right:16px}
+.when b{display:block;font-size:40px;line-height:1;color:var(--green)}
+.ticket.hot .when b{color:var(--terra)}
+.when span{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--muted)}
+.ticket h3{margin:0 0 4px;font-size:19px;line-height:1.3}
+.meta{color:#55665b;font-size:14px}.meta b{color:var(--ink)}
+.tag{display:inline-block;background:var(--sand);border-radius:4px;padding:2px 9px;font-size:12px;font-weight:700;margin:7px 6px 0 0}
+a.go{background:var(--green);color:#fff;text-decoration:none;font-weight:800;padding:12px 18px;border-radius:40px;white-space:nowrap;font-size:14px}
+a.go:hover{background:var(--terra)}
+.alert{max-width:1060px;margin:34px auto;padding:0 22px}
+.alert .box{background:var(--ink);color:var(--paper);border-radius:14px;padding:30px;display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:820px){.alert .box{grid-template-columns:1.2fr 1fr;align-items:center}}
+.alert h2{margin:0 0 8px;font-size:30px}.alert p{color:#c9d4c6;margin:0}
+.alert form{display:grid;gap:10px}
+.alert input,.alert select{padding:13px 15px;border-radius:10px;border:0;font-size:16px;width:100%}
+.alert button{padding:14px;border:0;border-radius:10px;background:var(--terra);color:#fff;font-size:16px;font-weight:900;cursor:pointer}
+.notice{display:none;background:#274a3c;border:1px solid #3f6d59;color:#ffe1a8;border-radius:10px;padding:12px 14px;font-size:14px}
+footer{max-width:1060px;margin:0 auto;padding:6px 22px 46px;color:var(--muted);font-size:13px}
+footer a{color:var(--green)}
+@media(max-width:640px){.ticket{grid-template-columns:74px 1fr}.ticket a.go{grid-column:1/-1;text-align:center}.when b{font-size:30px}}
 </style></head><body>
-<header><div class="logo">Matfotch<span>.</span></div>
-<nav><a href="#radar">Délais</a><a href="#radar-form">Alertes</a></nav></header>
-<section class="hero"><div class="kicker">ما تفوت حتى مباراة</div>
-<h1>Le délai passe vite.<br><em>Toi, tu seras prévenu avant.</em></h1>
-<p>Matfotch surveille les concours de la fonction publique marocaine et t'envoie par email
-uniquement ceux qui correspondent à ton diplôme — avec un rappel quand le dernier délai approche.</p>
-<div class="stats">
-<div class="stat"><b id="stat-count">…</b><span>concours sur le radar</span></div>
-<div class="stat"><b id="stat-posts">…</b><span>postes ouverts</span></div>
-<div class="stat"><b>J-7 · J-3 · J-1</b><span>rappels avant fermeture</span></div>
+<header><div class="logo">Matfotch<span>.</span><small>Concours Maroc · délais en direct</small></div>
+<nav class="sans"><a href="#delais">Délais</a><a href="#alertes">Alertes</a></nav></header>
+
+<section class="hero">
+<div class="ar">ما تفوت حتى مباراة</div>
+<h1>Chaque concours ouvert,<br><em>avant qu'il ne ferme.</em></h1>
+<p>Matfotch collecte chaque matin les concours de la fonction publique marocaine depuis le portail officiel et les classe par dernier délai. Tu vois ce qui ferme, quand, et pour quel diplôme.</p>
+<div class="ticker sans">
+<div class="tick"><b id="stat-count">…</b><span>concours ouverts</span></div>
+<div class="tick"><b id="stat-posts">…</b><span>postes à pourvoir</span></div>
+<div class="tick hot"><b id="stat-next">…</b><span>prochaine fermeture</span></div>
+<div class="tick"><b id="stat-week">…</b><span>ferment sous 7 jours</span></div>
 </div></section>
-<div class="wrap">
-<div class="panel" id="radar-form"><h2>Active ton radar</h2>
-<p class="sub">20 secondes, pas de compte, pas de mot de passe.</p>
-<form id="signup">
-<label>Ton email</label><input type="email" id="email" required placeholder="toi@exemple.com">
-<label>Ton diplôme</label><select id="diploma">
+
+<div class="controls sans">
+<input id="q" type="search" placeholder="Chercher : santé, technicien, intérieur, finances…">
+<div class="chips" id="chips">
+<button class="chip on" data-dip="all">Tous diplômes</button>
+<button class="chip" data-dip="bac">Bac</button>
+<button class="chip" data-dip="technicien">Technicien (Bac+2)</button>
+<button class="chip" data-dip="licence">Licence</button>
+<button class="chip" data-dip="master">Master</button>
+<button class="chip" data-dip="ingenieur">Ingénieur</button>
+<button class="chip" data-dip="doctorat">Doctorat</button>
+</div></div>
+
+<div class="wrap" id="delais">
+<h2 class="sec sans">Délais en cours — du plus urgent au plus lointain</h2>
+<div id="list"><p>Chargement des concours…</p></div>
+</div>
+
+<section class="alert" id="alertes"><div class="box">
+<div><h2>Les alertes arrivent bientôt.</h2>
+<p>Prochaine étape : un email quand un concours correspond à ton diplôme, et des rappels <b>7, 3 et 1 jour</b> avant la fermeture. Ce n'est pas encore actif — laisse ton profil, tu seras prévenu à l'ouverture.</p></div>
+<form id="signup" class="sans">
+<input type="email" id="email" required placeholder="Ton email">
+<select id="diploma">
 <option value="bac">Bac</option>
 <option value="technicien" selected>Technicien spécialisé (Bac+2)</option>
 <option value="licence">Licence (Bac+3)</option>
 <option value="master">Master (Bac+5)</option>
 <option value="ingenieur">Ingénieur d'État</option>
 <option value="doctorat">Doctorat</option></select>
-<label>Ta spécialité</label><input id="specialty" placeholder="génie civil, droit, informatique…">
-<label>Ta zone</label><select id="city">
-<option>Tout le Maroc</option><option>Casablanca</option><option>Rabat</option>
-<option>Tanger</option><option>Marrakech</option><option>Agadir</option><option>Fès</option>
-<option>Meknès</option><option>Oujda</option><option>Kénitra</option><option>Tétouan</option></select>
-<button type="submit">Préviens-moi avant le délai</button>
+<button type="submit">Me prévenir à l'ouverture</button>
 <div class="notice" id="notice"></div>
-<p class="sub" style="margin-top:12px">Confirmation par email d'abord. Un clic pour partir, zéro spam.</p>
-</form></div>
-<div class="panel" id="radar"><h2>⏳ Délais en cours</h2>
-<p class="sub" id="updated">Collectés automatiquement depuis le portail officiel, triés par fermeture la plus proche.</p>
-<div id="list">Chargement du radar…</div></div>
-</div>
-<footer>Matfotch suit les délais pour toi, mais ne recrute personne : les candidatures se déposent
-uniquement sur <a href="https://www.emploi-public.ma">emploi-public.ma</a>.
-Vérifiez toujours l'avis officiel avant de postuler.</footer>
+</form></div></section>
+
+<footer class="sans">Matfotch est un service indépendant de suivi des délais. Il ne recrute personne :
+les candidatures se déposent uniquement sur <a href="https://www.emploi-public.ma">emploi-public.ma</a>,
+et l'avis officiel fait toujours foi. Données collectées chaque matin depuis le portail officiel.</footer>
+
 <script>
 const RANK={bac:1,technicien:2,licence:3,master:4,ingenieur:5,doctorat:6};
-let DATA=[];
+let DATA=[],dip='all';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MONTHS=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+function fmtDate(iso){const d=new Date(iso.slice(0,10)+'T00:00:00');return d.getDate()+' '+MONTHS[d.getMonth()]+' '+d.getFullYear();}
 function render(){
-  const dip=document.getElementById('diploma').value;
-  const spec=document.getElementById('specialty').value.trim().toLowerCase();
-  const today=new Date(); today.setHours(0,0,0,0);
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const today=new Date();today.setHours(0,0,0,0);
   const open=DATA.filter(c=>new Date(c.deadline)>=today)
                  .sort((a,b)=>a.deadline.localeCompare(b.deadline));
+  const days=c=>Math.round((new Date(c.deadline.slice(0,10)+'T00:00:00')-today)/86400000);
   document.getElementById('stat-count').textContent=open.length;
-  document.getElementById('stat-posts').textContent=open.reduce((n,c)=>n+(c.posts||0),0);
-  document.getElementById('list').innerHTML=open.map(c=>{
-    const days=Math.round((new Date(c.deadline.slice(0,10)+'T00:00:00')-today)/86400000);
-    const hay=((c.specialties||[]).join(' ')+' '+c.title).toLowerCase();
-    const match=RANK[dip]>=RANK[c.diploma_level]&&(!spec||hay.includes(spec));
-    return `<div class="item" style="opacity:${match?1:.5}">
-      <div class="days ${days<=7?'hot':''} ${match?'match':''}"><b>${days}</b><span>jours<br>restants</span></div>
+  document.getElementById('stat-posts').textContent=open.reduce((n,c)=>n+(c.posts||0),0).toLocaleString('fr-FR');
+  document.getElementById('stat-next').textContent=open.length?fmtDate(open[0].deadline).replace(/ \d{4}$/,''):'—';
+  document.getElementById('stat-week').textContent=open.filter(c=>days(c)<=7).length;
+  const shown=open.filter(c=>(dip==='all'||RANK[dip]>=RANK[c.diploma_level])
+    &&(!q||(c.title+' '+c.administration).toLowerCase().includes(q)));
+  document.getElementById('list').innerHTML=shown.map(c=>{
+    const d=days(c);
+    return `<article class="ticket ${d<=7?'hot':''}">
+      <div class="when"><b>${d}</b><span>${d<=1?'jour restant':'jours restants'}</span></div>
       <div><h3>${esc(c.title)}</h3>
-      <div class="meta">Dernier délai : <b>${esc(c.deadline.slice(0,10))} à ${esc(c.deadline.slice(11,16))}</b>
-      ${c.exam_date?'· Épreuve : '+esc(c.exam_date):''}<br>Profil demandé : ${esc(c.diploma_label)}</div>
-      <span class="tag">${c.posts||'?'} postes</span>
-      ${match?'<span class="tag you">✓ Ton profil</span>':''}<br>
-      <a class="btn" href="${esc(c.official_url)}" target="_blank" rel="noopener">Ouvrir l'avis officiel →</a>
-      </div></div>`;
-  }).join('')||'<p>Aucun délai en cours sur le radar.</p>';
+      <div class="meta sans">Dernier délai : <b>${fmtDate(c.deadline)} à ${esc(c.deadline.slice(11,16))}</b>
+      ${c.exam_date?'· Épreuve : '+fmtDate(c.exam_date):''}<br>Profil : ${esc(c.diploma_label)}</div>
+      <span class="tag sans">${(c.posts||0).toLocaleString('fr-FR')} postes</span>
+      ${d<=7?'<span class="tag sans" style="background:#f6ddd2;color:#8a3418">Ferme bientôt</span>':''}</div>
+      <a class="go sans" href="${esc(c.official_url)}" target="_blank" rel="noopener">Avis officiel →</a>
+    </article>`;
+  }).join('')||'<p>Aucun concours ne correspond à ce filtre pour le moment.</p>';
 }
 fetch('concours.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();})
-  .catch(()=>{document.getElementById('list').textContent='Radar momentanément indisponible.';});
-document.getElementById('diploma').addEventListener('change',render);
-document.getElementById('specialty').addEventListener('input',render);
+  .catch(()=>{document.getElementById('list').textContent='Données momentanément indisponibles.';});
+document.getElementById('q').addEventListener('input',render);
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');dip=b.dataset.dip;render();
+});
 document.getElementById('signup').addEventListener('submit',e=>{
   e.preventDefault();
-  const n=document.getElementById('notice'); n.style.display='block';
-  n.textContent="Les alertes email ouvrent très bientôt. Ton profil est noté sur cet appareil ; "
-    +"reviens dès l'ouverture pour confirmer ton inscription par email.";
+  const n=document.getElementById('notice');n.style.display='block';
+  n.textContent="Noté sur cet appareil. Les alertes email ouvrent très bientôt — reviens confirmer ton inscription à l'ouverture.";
   try{localStorage.setItem('matfotch-profile',JSON.stringify({
     email:document.getElementById('email').value,
-    diploma:document.getElementById('diploma').value,
-    specialty:document.getElementById('specialty').value,
-    city:document.getElementById('city').value}));}catch(_){}
+    diploma:document.getElementById('diploma').value}));}catch(_){}
 });
 </script></body></html>
