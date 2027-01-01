@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matfotch — ما تفوت حتى مباراة | Radar des concours Maroc</title>
+<meta name="description" content="Matfotch surveille les concours de la fonction publique marocaine et te prévient avant le dernier délai.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',system-ui,-apple-system,Roboto,sans-serif;color:#e8ecf4;background:#0d1220;line-height:1.55}
+header{padding:16px 22px;display:flex;justify-content:space-between;align-items:center;max-width:1080px;margin:0 auto}
+.logo{font-weight:900;font-size:24px}.logo span{color:#ffb02e}
+nav a{color:#9fb0cc;text-decoration:none;margin-left:18px;font-size:14px;font-weight:600}
+.hero{max-width:1080px;margin:0 auto;padding:34px 22px 6px}
+.kicker{color:#ffb02e;font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:10px 0;color:#fff}.hero h1 em{color:#ffb02e;font-style:normal}
+.hero p{font-size:17px;color:#b9c4da;max-width:620px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}
+.stat{background:#151d33;border:1px solid #24304f;border-radius:14px;padding:14px 18px;min-width:140px}
+.stat b{display:block;font-size:26px;color:#fff}.stat span{color:#8fa1c0;font-size:13px}
+.wrap{max-width:1080px;margin:0 auto;padding:10px 22px 30px;display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:900px){.wrap{grid-template-columns:380px 1fr;align-items:start}}
+.panel{background:#151d33;border:1px solid #24304f;border-radius:18px;padding:22px}
+.panel h2{margin:0 0 4px;color:#fff;font-size:20px}.sub{color:#8fa1c0;font-size:14px;margin:0 0 8px}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:13px;color:#c7d2e8;text-transform:uppercase;letter-spacing:.6px}
+input,select{width:100%;padding:12px;border:1px solid #2c3a5e;border-radius:11px;font-size:16px;background:#0d1220;color:#fff}
+button{margin-top:20px;width:100%;padding:15px;border:0;border-radius:11px;background:#ffb02e;color:#1a1206;font-size:17px;font-weight:900;cursor:pointer}
+.item{display:grid;grid-template-columns:74px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #24304f}
+.days{text-align:center;background:#0d1220;border:1px solid #2c3a5e;border-radius:14px;padding:10px 4px;height:fit-content}
+.days.match{border-color:#ffb02e}.days b{display:block;font-size:30px;color:#ffb02e;line-height:1}
+.days.hot b{color:#ff5d5d}.days span{font-size:11px;color:#8fa1c0;text-transform:uppercase;letter-spacing:1px}
+.item h3{margin:0 0 5px;font-size:17px;color:#fff}.meta{color:#9fb0cc;font-size:14px}.meta b{color:#e8ecf4}
+.tag{display:inline-block;background:#1d2a47;color:#c7d2e8;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;margin:6px 6px 0 0}
+.tag.you{background:#ffb02e;color:#1a1206}
+a.btn{display:inline-block;margin-top:10px;background:#ffb02e;color:#1a1206;padding:9px 16px;border-radius:9px;text-decoration:none;font-weight:800}
+.notice{display:none;background:#2a2110;border:1px solid #6b5316;color:#ffd98a;border-radius:12px;padding:14px 16px;margin-top:16px}
+footer{max-width:1080px;margin:0 auto;padding:10px 22px 44px;color:#71829f;font-size:13px}footer a{color:#ffb02e}
+</style></head><body>
+<header><div class="logo">Matfotch<span>.</span></div>
+<nav><a href="#radar">Délais</a><a href="#radar-form">Alertes</a></nav></header>
+<section class="hero"><div class="kicker">ما تفوت حتى مباراة</div>
+<h1>Le délai passe vite.<br><em>Toi, tu seras prévenu avant.</em></h1>
+<p>Matfotch surveille les concours de la fonction publique marocaine et t'envoie par email
+uniquement ceux qui correspondent à ton diplôme — avec un rappel quand le dernier délai approche.</p>
+<div class="stats">
+<div class="stat"><b id="stat-count">…</b><span>concours sur le radar</span></div>
+<div class="stat"><b id="stat-posts">…</b><span>postes ouverts</span></div>
+<div class="stat"><b>J-7 · J-3 · J-1</b><span>rappels avant fermeture</span></div>
+</div></section>
+<div class="wrap">
+<div class="panel" id="radar-form"><h2>Active ton radar</h2>
+<p class="sub">20 secondes, pas de compte, pas de mot de passe.</p>
+<form id="signup">
+<label>Ton email</label><input type="email" id="email" required placeholder="toi@exemple.com">
+<label>Ton diplôme</label><select id="diploma">
+<option value="bac">Bac</option>
+<option value="technicien" selected>Technicien spécialisé (Bac+2)</option>
+<option value="licence">Licence (Bac+3)</option>
+<option value="master">Master (Bac+5)</option>
+<option value="ingenieur">Ingénieur d'État</option>
+<option value="doctorat">Doctorat</option></select>
+<label>Ta spécialité</label><input id="specialty" placeholder="génie civil, droit, informatique…">
+<label>Ta zone</label><select id="city">
+<option>Tout le Maroc</option><option>Casablanca</option><option>Rabat</option>
+<option>Tanger</option><option>Marrakech</option><option>Agadir</option><option>Fès</option>
+<option>Meknès</option><option>Oujda</option><option>Kénitra</option><option>Tétouan</option></select>
+<button type="submit">Préviens-moi avant le délai</button>
+<div class="notice" id="notice"></div>
+<p class="sub" style="margin-top:12px">Confirmation par email d'abord. Un clic pour partir, zéro spam.</p>
+</form></div>
+<div class="panel" id="radar"><h2>⏳ Délais en cours</h2>
+<p class="sub" id="updated">Collectés automatiquement depuis le portail officiel, triés par fermeture la plus proche.</p>
+<div id="list">Chargement du radar…</div></div>
+</div>
+<footer>Matfotch suit les délais pour toi, mais ne recrute personne : les candidatures se déposent
+uniquement sur <a href="https://www.emploi-public.ma">emploi-public.ma</a>.
+Vérifiez toujours l'avis officiel avant de postuler.</footer>
+<script>
+const RANK={bac:1,technicien:2,licence:3,master:4,ingenieur:5,doctorat:6};
+let DATA=[];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+  const dip=document.getElementById('diploma').value;
+  const spec=document.getElementById('specialty').value.trim().toLowerCase();
+  const today=new Date(); today.setHours(0,0,0,0);
+  const open=DATA.filter(c=>new Date(c.deadline)>=today)
+                 .sort((a,b)=>a.deadline.localeCompare(b.deadline));
+  document.getElementById('stat-count').textContent=open.length;
+  document.getElementById('stat-posts').textContent=open.reduce((n,c)=>n+(c.posts||0),0);
+  document.getElementById('list').innerHTML=open.map(c=>{
+    const days=Math.round((new Date(c.deadline.slice(0,10)+'T00:00:00')-today)/86400000);
+    const hay=((c.specialties||[]).join(' ')+' '+c.title).toLowerCase();
+    const match=RANK[dip]>=RANK[c.diploma_level]&&(!spec||hay.includes(spec));
+    return `<div class="item" style="opacity:${match?1:.5}">
+      <div class="days ${days<=7?'hot':''} ${match?'match':''}"><b>${days}</b><span>jours<br>restants</span></div>
+      <div><h3>${esc(c.title)}</h3>
+      <div class="meta">Dernier délai : <b>${esc(c.deadline.slice(0,10))} à ${esc(c.deadline.slice(11,16))}</b>
+      ${c.exam_date?'· Épreuve : '+esc(c.exam_date):''}<br>Profil demandé : ${esc(c.diploma_label)}</div>
+      <span class="tag">${c.posts||'?'} postes</span>
+      ${match?'<span class="tag you">✓ Ton profil</span>':''}<br>
+      <a class="btn" href="${esc(c.official_url)}" target="_blank" rel="noopener">Ouvrir l'avis officiel →</a>
+      </div></div>`;
+  }).join('')||'<p>Aucun délai en cours sur le radar.</p>';
+}
+fetch('concours.json?v='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();})
+  .catch(()=>{document.getElementById('list').textContent='Radar momentanément indisponible.';});
+document.getElementById('diploma').addEventListener('change',render);
+document.getElementById('specialty').addEventListener('input',render);
+document.getElementById('signup').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=document.getElementById('notice'); n.style.display='block';
+  n.textContent="Les alertes email ouvrent très bientôt. Ton profil est noté sur cet appareil ; "
+    +"reviens dès l'ouverture pour confirmer ton inscription par email.";
+  try{localStorage.setItem('matfotch-profile',JSON.stringify({
+    email:document.getElementById('email').value,
+    diploma:document.getElementById('diploma').value,
+    specialty:document.getElementById('specialty').value,
+    city:document.getElementById('city').value}));}catch(_){}
+});
+</script></body></html>
