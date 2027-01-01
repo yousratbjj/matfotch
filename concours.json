@@ -13,7 +13,11 @@
   "deadline": "2027-01-03T16:30:00+01:00",
   "exam_date": "2027-02-14",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/9fc6ec70-079b-4127-aef2-63a208e3caac",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "intérieur",
+   "technicien"
+  ]
  },
  {
   "id": "13d64d75-1237-4115-bd88-bd5696680077",
@@ -29,7 +33,10 @@
   "deadline": "2027-01-03T16:30:00+01:00",
   "exam_date": "2027-02-14",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/13d64d75-1237-4115-bd88-bd5696680077",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "intérieur"
+  ]
  },
  {
   "id": "30661550-6b31-4319-a5a6-6c8f3957e818",
@@ -45,7 +52,11 @@
   "deadline": "2027-01-03T16:30:00+01:00",
   "exam_date": "2027-02-14",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/30661550-6b31-4319-a5a6-6c8f3957e818",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "ingénieur",
+   "intérieur"
+  ]
  },
  {
   "id": "abbb4a24-0173-4e1c-802d-f41ae285c96d",
@@ -61,7 +72,11 @@
   "deadline": "2027-01-04T16:30:00+01:00",
   "exam_date": "2027-01-10",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/abbb4a24-0173-4e1c-802d-f41ae285c96d",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "médecin",
+   "santé"
+  ]
  },
  {
   "id": "dacacefb-c6ad-4cd9-ace0-551cb1c9143a",
@@ -77,7 +92,12 @@
   "deadline": "2027-01-04T16:30:00+01:00",
   "exam_date": "2027-01-10",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/dacacefb-c6ad-4cd9-ace0-551cb1c9143a",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "médecin",
+   "médicaments",
+   "santé"
+  ]
  },
  {
   "id": "e8ce98e1-ebd7-4f70-8265-26a04f2a1f83",
@@ -93,7 +113,11 @@
   "deadline": "2027-01-04T16:30:00+01:00",
   "exam_date": "2027-01-10",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/e8ce98e1-ebd7-4f70-8265-26a04f2a1f83",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "médecin",
+   "santé"
+  ]
  },
  {
   "id": "ddb32705-eb23-438d-bedf-7b1fdaf3e1d9",
@@ -109,7 +133,10 @@
   "deadline": "2027-01-08T16:30:00+01:00",
   "exam_date": "2027-01-31",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/ddb32705-eb23-438d-bedf-7b1fdaf3e1d9",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "droits"
+  ]
  },
  {
   "id": "860fc5fe-4280-4adf-bbaf-0f98d749051d",
@@ -125,7 +152,10 @@
   "deadline": "2027-01-08T16:30:00+01:00",
   "exam_date": "2027-01-31",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/860fc5fe-4280-4adf-bbaf-0f98d749051d",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "droits"
+  ]
  },
  {
   "id": "39cac502-f818-4716-a66b-878b2dbbf6f1",
@@ -141,7 +171,10 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-01-31",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/39cac502-f818-4716-a66b-878b2dbbf6f1",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "finances"
+  ]
  },
  {
   "id": "1dcfab5b-564e-4ba6-8287-727fcb94d329",
@@ -157,7 +190,10 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/1dcfab5b-564e-4ba6-8287-727fcb94d329",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "industrie"
+  ]
  },
  {
   "id": "65883f6a-4cb8-41bb-ab9a-81ce7863a7d0",
@@ -173,7 +209,11 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/65883f6a-4cb8-41bb-ab9a-81ce7863a7d0",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "industrie",
+   "technicien"
+  ]
  },
  {
   "id": "7616593d-3c5c-4fbb-89ae-8e4f4d862223",
@@ -189,7 +229,11 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/7616593d-3c5c-4fbb-89ae-8e4f4d862223",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "administrateur",
+   "industrie"
+  ]
  },
  {
   "id": "78c447e1-a454-4f78-acc2-4c008079948b",
@@ -205,7 +249,11 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/78c447e1-a454-4f78-acc2-4c008079948b",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "administrateur",
+   "industrie"
+  ]
  },
  {
   "id": "e89fe865-5b15-4ed3-81b6-aa7abfc87841",
@@ -221,7 +269,11 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/e89fe865-5b15-4ed3-81b6-aa7abfc87841",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "industrie",
+   "ingénieur"
+  ]
  },
  {
   "id": "b69d525c-df85-47d0-b9fc-ed1f3e891f34",
@@ -237,7 +289,11 @@
   "deadline": "2027-01-13T16:30:00+01:00",
   "exam_date": "2027-01-31",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/b69d525c-df85-47d0-b9fc-ed1f3e891f34",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "administrateur",
+   "santé"
+  ]
  },
  {
   "id": "893aa8d7-4a5e-48e4-b4bd-7e96818df428",
@@ -253,7 +309,10 @@
   "deadline": "2027-01-14T16:30:00+01:00",
   "exam_date": "2027-01-23",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/893aa8d7-4a5e-48e4-b4bd-7e96818df428",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "enseignement"
+  ]
  },
  {
   "id": "eb79555b-1470-4c4f-a728-515f3cd43a58",
@@ -269,7 +328,11 @@
   "deadline": "2027-01-14T16:30:00+01:00",
   "exam_date": "2027-01-24",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/eb79555b-1470-4c4f-a728-515f3cd43a58",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "ingénieur",
+   "intérieur"
+  ]
  },
  {
   "id": "3e5641b8-3f22-47db-a6b6-a48c3bbe528e",
@@ -285,7 +348,11 @@
   "deadline": "2027-01-14T16:30:00+01:00",
   "exam_date": "2027-01-24",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/3e5641b8-3f22-47db-a6b6-a48c3bbe528e",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "intérieur",
+   "technicien"
+  ]
  },
  {
   "id": "d2827348-1b0e-40f8-8434-9713cc26c82b",
@@ -301,7 +368,10 @@
   "deadline": "2027-01-14T16:30:00+01:00",
   "exam_date": "2027-01-31",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/d2827348-1b0e-40f8-8434-9713cc26c82b",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "finances"
+  ]
  },
  {
   "id": "ed3ea894-371b-4380-b2e9-04eab401a08e",
@@ -317,7 +387,11 @@
   "deadline": "2027-01-15T23:00:00+01:00",
   "exam_date": "",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/ed3ea894-371b-4380-b2e9-04eab401a08e",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "technicien",
+   "transport"
+  ]
  },
  {
   "id": "d32e6b9b-3555-42d7-a877-47161e0adbb4",
@@ -333,7 +407,10 @@
   "deadline": "2027-01-18T16:30:00+01:00",
   "exam_date": "2027-02-20",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/d32e6b9b-3555-42d7-a877-47161e0adbb4",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "eau"
+  ]
  },
  {
   "id": "aadca313-07af-4c3f-8848-f7ce9e5e3ca8",
@@ -349,7 +426,11 @@
   "deadline": "2027-01-18T16:30:00+01:00",
   "exam_date": "2027-02-20",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/aadca313-07af-4c3f-8848-f7ce9e5e3ca8",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "eau",
+   "ingénieur"
+  ]
  },
  {
   "id": "8e76b467-0221-4c93-a299-dea2edfa62ab",
@@ -365,7 +446,11 @@
   "deadline": "2027-01-21T16:30:00+01:00",
   "exam_date": "2027-01-24",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/8e76b467-0221-4c93-a299-dea2edfa62ab",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "médecin",
+   "santé"
+  ]
  },
  {
   "id": "254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
@@ -381,7 +466,11 @@
   "deadline": "2027-01-28T16:30:00+01:00",
   "exam_date": "2027-02-14",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "santé",
+   "technicien"
+  ]
  },
  {
   "id": "06f2df84-0753-47a3-95b9-4aa040df8c72",
@@ -397,7 +486,10 @@
   "deadline": "2027-01-28T16:30:00+01:00",
   "exam_date": "2027-02-14",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/06f2df84-0753-47a3-95b9-4aa040df8c72",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "santé"
+  ]
  },
  {
   "id": "38347509-6e8f-4ee5-a56b-63a1d8544173",
@@ -413,7 +505,11 @@
   "deadline": "2027-01-29T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/38347509-6e8f-4ee5-a56b-63a1d8544173",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "eau",
+   "ingénieur"
+  ]
  },
  {
   "id": "818f2f77-2f16-4beb-935d-33754239f578",
@@ -429,7 +525,11 @@
   "deadline": "2027-01-29T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/818f2f77-2f16-4beb-935d-33754239f578",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "eau",
+   "technicien"
+  ]
  },
  {
   "id": "e77757d9-700d-4de7-9014-559809ab8831",
@@ -445,7 +545,11 @@
   "deadline": "2027-01-29T16:30:00+01:00",
   "exam_date": "2027-03-21",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/e77757d9-700d-4de7-9014-559809ab8831",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "eau",
+   "technicien"
+  ]
  },
  {
   "id": "05b74ace-c2dc-4055-ade6-f5055b9688e0",
@@ -461,7 +565,11 @@
   "deadline": "2027-02-01T16:30:00+01:00",
   "exam_date": "",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/05b74ace-c2dc-4055-ade6-f5055b9688e0",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "administrateur",
+   "sport"
+  ]
  },
  {
   "id": "bb2a84a3-e3cb-40d1-adee-cb8d300b5c1a",
@@ -477,7 +585,12 @@
   "deadline": "2027-02-03T18:00:00+01:00",
   "exam_date": "",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/bb2a84a3-e3cb-40d1-adee-cb8d300b5c1a",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "administrateur",
+   "médicaments",
+   "santé"
+  ]
  },
  {
   "id": "c4b09345-7d6b-4143-9b07-b87c3622dab6",
@@ -493,7 +606,12 @@
   "deadline": "2027-02-03T18:00:00+01:00",
   "exam_date": "",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/c4b09345-7d6b-4143-9b07-b87c3622dab6",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "médicaments",
+   "santé",
+   "technicien"
+  ]
  },
  {
   "id": "91221b77-0392-49e0-8e6c-b1ca9bb70b9e",
@@ -509,7 +627,11 @@
   "deadline": "2027-02-19T16:30:00+01:00",
   "exam_date": "2027-03-07",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/91221b77-0392-49e0-8e6c-b1ca9bb70b9e",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "santé",
+   "technicien"
+  ]
  },
  {
   "id": "b174cced-d777-4d29-9597-fd23a4714360",
@@ -525,6 +647,10 @@
   "deadline": "2027-03-12T16:30:00+01:00",
   "exam_date": "2027-03-28",
   "official_url": "https://www.emploi-public.ma/fr/concours/details/b174cced-d777-4d29-9597-fd23a4714360",
-  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel."
+  "source_note": "Collecté le 2027-01-01 depuis emploi-public.ma; vérifier l'avis officiel.",
+  "keywords": [
+   "santé",
+   "technicien"
+  ]
  }
 ]
